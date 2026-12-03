@@ -14,3 +14,5 @@ INSTALLING:
 
 6. You can also specify IncludeCountsPattern array in settings file which allow to combine visits.  
    For example IncludeCountsPattern[gallery]=\(offset\).* will set visits count for all urls like "/gallery/test-gallery", "/gallery/test-gallery/(offset)/0", "/gallery/test-gallery/(offset)/1" etc.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
